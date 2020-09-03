@@ -12,7 +12,7 @@ earthquake predictability.
 
 ## Installing PyCSEP
 
-The installation instructions can be found [here](https://github.com/SCECcode/pycsep/blob/master/README.md).
+The installation instructions can be found [here](https://github.com/SCECcode/pycsep/blob/master/README.md#installing-pycsep).
 
 ## Documentation 
 
