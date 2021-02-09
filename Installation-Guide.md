@@ -1,6 +1,6 @@
 # Installation Instructions
 
-This document provides detailed installation instructions including configuring a Python installation from scratch using [conda](https://docs.conda.io/en/latest/miniconda.html).
+This document provides detailed installation instructions including configuring a Python installation from scratch using [conda](https://docs.conda.io/en/latest/miniconda.html). This guide is intended for users that are not familiar with configuring their own Python virtual environments.
 
 ## Installing Python
 
