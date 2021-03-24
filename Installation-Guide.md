@@ -22,7 +22,7 @@ If the `conda` installation was successful, you should now be able to create a `
 
 ```
 conda create -n pycsep
-conda actiavte pycsep
+conda activate pycsep
 ```
 
 
