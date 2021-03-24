@@ -42,3 +42,15 @@ python -c 'import pycsep'
 
 If the installation works, that command will run without error.
 
+
+## (optional) Working with Jupyter Lab
+
+For new python users, we recommend using Jupyter Lab to create your evaluations. It can be installed by
+
+```
+conda install --channel conda-forge jupyterlab
+jupyter-lab
+``` 
+
+Jupyter-lab will open in a browser, and you can create/open your scripts from there.
+
