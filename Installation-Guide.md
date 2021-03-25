@@ -37,7 +37,7 @@ conda install --channel conda-forge pycsep
 You can verify the installation by opening an interactive Python session on the command line.  
 
 ```
-python -c 'import pycsep'
+python -c 'import csep'
 ``` 
 
 If the installation works, that command will run without error.
