@@ -1,8 +1,8 @@
 # Installation Instructions
 
-This document provides detailed installation instructions including configuring a Python installation from scratch using [conda](https://docs.conda.io/en/latest/miniconda.html). This guide is intended for users that are not familiar with configuring their own Python virtual environments.
+This document provides detailed installation instructions for installing `pyCSEP` using [conda](https://docs.conda.io/en/latest/miniconda.html). This guide is intended as a starting place for users that are not familiar with configuring their own Python virtual environments or `conda`.
 
-For this example, we will be using `conda` a package management system that handles binary installations well.  
+`conda` is a package manager that is helpful managing installations with compiled binary distributions. This tends to be the case with many scientific Python packages.
 
 If you prefer to not use `conda` you can follow the instructions on the README file in the repository. We recommend setting up a virtual environment for this installation.
 
